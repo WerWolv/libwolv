@@ -7,8 +7,6 @@
 #include <functional>
 #include <optional>
 #include <string>
-#include <thread>
-#include <list>
 
 namespace wolv::net {
 

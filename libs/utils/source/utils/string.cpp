@@ -1,6 +1,5 @@
 #include <wolv/utils/string.hpp>
 
-#include <cmath>
 
 namespace wolv::util {
 

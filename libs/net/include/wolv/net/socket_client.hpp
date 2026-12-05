@@ -3,9 +3,7 @@
 #include <wolv/types.hpp>
 #include <wolv/net/common.hpp>
 
-#include <functional>
 #include <string>
-#include <thread>
 #include <vector>
 
 namespace wolv::net {
