@@ -1,6 +1,7 @@
 #pragma once
 
 #include <charconv>
+#include <cstdlib>
 #include <wolv/utils/string.hpp>
 
 namespace wolv::util {
